@@ -13,4 +13,4 @@ if(endpoint){status.textContent='Sending your request.';try{const response=await
 const subject=encodeURIComponent('Voice Gym iOS early access');
 const body=encodeURIComponent('Please add me to the Voice Gym iOS early access list. My email is '+email+'.');
 status.textContent='Opening your email app. Your request is sent only when you press send there.';
-window.location.href='mailto:hello@voicegym.app?subject='+subject+'&body='+body;});}
+window.location.href='mailto:arpit24sahu@gmail.com?subject='+subject+'&body='+body;});}

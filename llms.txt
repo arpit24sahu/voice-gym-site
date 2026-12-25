@@ -25,12 +25,12 @@ Voice Gym is a self guided practice tool for adults. It is not medical care, spe
 Adults who want clearer speech, sharper articulation, steadier breath, better pitch control, calmer pace and more confidence in meetings, calls, presentations and everyday speaking.
 
 ## Pages
-- Home: https://voicegym.app/
-- Blog: https://voicegym.app/blog/
-- How to Stop Mumbling and Speak Clearly: https://voicegym.app/blog/how-to-stop-mumbling.html
-- Articulation Exercises for Clear Speech: https://voicegym.app/blog/articulation-exercises-for-clear-speech.html
-- A Simple Vocal Warm Up Routine Before Speaking: https://voicegym.app/blog/vocal-warm-up-routine.html
-- How to Sound Deeper and Clearer Without Forcing Your Voice: https://voicegym.app/blog/deeper-clearer-voice-safely.html
-- Public Speaking Voice Tips for Calm Confidence: https://voicegym.app/blog/public-speaking-voice-confidence.html
-- Tongue Twisters That Actually Improve Articulation: https://voicegym.app/blog/tongue-twisters-for-articulation.html
-- Breath Support for Speaking: Simple Drills That Help: https://voicegym.app/blog/breath-support-for-speaking.html
+- Home: https://voice-gym-site.vercel.app/
+- Blog: https://voice-gym-site.vercel.app/blog/
+- How to Stop Mumbling and Speak Clearly: https://voice-gym-site.vercel.app/blog/how-to-stop-mumbling.html
+- Articulation Exercises for Clear Speech: https://voice-gym-site.vercel.app/blog/articulation-exercises-for-clear-speech.html
+- A Simple Vocal Warm Up Routine Before Speaking: https://voice-gym-site.vercel.app/blog/vocal-warm-up-routine.html
+- How to Sound Deeper and Clearer Without Forcing Your Voice: https://voice-gym-site.vercel.app/blog/deeper-clearer-voice-safely.html
+- Public Speaking Voice Tips for Calm Confidence: https://voice-gym-site.vercel.app/blog/public-speaking-voice-confidence.html
+- Tongue Twisters That Actually Improve Articulation: https://voice-gym-site.vercel.app/blog/tongue-twisters-for-articulation.html
+- Breath Support for Speaking: Simple Drills That Help: https://voice-gym-site.vercel.app/blog/breath-support-for-speaking.html
