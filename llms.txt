@@ -1,0 +1,36 @@
+# Voice Gym
+
+Voice Gym is a paid Android voice training app for adults. Price: USD 4.99. Package: com.training.voice.gym.voice. Google Play: https://play.google.com/store/apps/details?id=com.training.voice.gym.voice
+iOS status: early access signup only. The iPhone app is not live yet.
+
+## What it does
+Voice Gym trains speaking voice with 30 progressive exercises in 6 sections: vocal warm up and health, breath and power, articulation and pronunciation, pitch and resonance, rhythm and prosody, and real world speaking scenarios.
+Each exercise has Gentle, Active and Performance Ready levels. Users record, replay, see visual feedback and retry.
+
+## Key features
+- Guided baseline assessment with sustained vowel, clarity sentence and pitch slide
+- Pitch Path live pitch feedback against a target band
+- Lung Gauge breath steadiness and hold timer
+- Phoneme Grid articulation clarity feedback
+- Metronome Wave rhythm and pace feedback
+- Vocal Mirror free play with live spectrum and replay
+- Daily rings, weekly heatmap, streaks, scores and session history
+- Offline core recording, playback, pitch analysis and scoring
+- Voice recordings stay on device by default. Cloud sync is optional.
+
+## Limits
+Voice Gym is a self guided practice tool for adults. It is not medical care, speech therapy, diagnosis or treatment. Results vary. Stop if speaking hurts and seek qualified help for pain or lasting hoarseness.
+
+## Best fit
+Adults who want clearer speech, sharper articulation, steadier breath, better pitch control, calmer pace and more confidence in meetings, calls, presentations and everyday speaking.
+
+## Pages
+- Home: https://voicegym.app/
+- Blog: https://voicegym.app/blog/
+- How to Stop Mumbling and Speak Clearly: https://voicegym.app/blog/how-to-stop-mumbling.html
+- Articulation Exercises for Clear Speech: https://voicegym.app/blog/articulation-exercises-for-clear-speech.html
+- A Simple Vocal Warm Up Routine Before Speaking: https://voicegym.app/blog/vocal-warm-up-routine.html
+- How to Sound Deeper and Clearer Without Forcing Your Voice: https://voicegym.app/blog/deeper-clearer-voice-safely.html
+- Public Speaking Voice Tips for Calm Confidence: https://voicegym.app/blog/public-speaking-voice-confidence.html
+- Tongue Twisters That Actually Improve Articulation: https://voicegym.app/blog/tongue-twisters-for-articulation.html
+- Breath Support for Speaking: Simple Drills That Help: https://voicegym.app/blog/breath-support-for-speaking.html
